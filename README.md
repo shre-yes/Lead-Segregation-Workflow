@@ -20,9 +20,11 @@ The system is built entirely on **n8n** and utilizes the following components:
 - **Slack Nodes**: Sends immediate notifications for high-priority leads and logs all leads in a general channel.
 
 ### 🖥️ Project Interfaces
-| **n8n Workflow** | **Lead Capture Form** |
-| :---: | :---: |
-| ![Workflow snapshot](assets/Workflow%20snapshot.PNG) | ![Google Form snapshot](assets/Google%20Form%20snapshot.png) |
+### Figure 1: n8n Workflow
+![Workflow snapshot](assets/Workflow%20snapshot.PNG)
+
+### Figure 2: Lead Capture Form
+![Google Form snapshot](assets/Google%20Form%20snapshot.png)
 
 ## 🔄 System Flow
 1. **Intake**: Client fills out a Google Form/Survey.
@@ -35,6 +37,10 @@ The system is built entirely on **n8n** and utilizes the following components:
 5. **Action**: 
    - **Hot Leads**: Immediate notification sent to a dedicated Slack channel (`#hot_leads`).
    - **All Leads**: Recorded in a general Slack channel (`#all-leads`) for tracking.
+
+### 🎬 Demo Video
+
+[![Watch Demo](assets/Workflow%20snapshot.PNG)](https://github.com/shre-yes/Lead-Segregation-Workflow/releases/download/v.1.0/lead-segrigation.mp4)
 
 ## 🧠 Lead Scoring Logic
 The **Lead Prioritizer** node uses a point-based system:
@@ -64,6 +70,3 @@ The **Lead Prioritizer** node uses a point-based system:
    - Open the **Google Sheets Trigger** and select your specific spreadsheet and worksheet.
    - Update the **Slack Nodes** with your desired channel IDs.
 5. Activate the workflow!
-
----
-*Created as part of the AMZ Prep Assignment.*
